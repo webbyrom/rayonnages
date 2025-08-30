@@ -1,0 +1,119 @@
+11-03-2025 10:42:50 - INFO  - 8.7.3 - 168,7 Mo/512 Mo - romweb-byrom > Start upgrade from 8.7.1
+11-03-2025 10:42:51 - INFO  - 8.7.3 - 171,3 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+11-03-2025 10:42:51 - INFO  - 8.7.3 - 171,3 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+    [wp_newsletter_sent.status] => Changed type of wp_newsletter_sent.status from tinyint(3) unsigned to tinyint(1) unsigned
+    [wp_newsletter_sent.open] => Changed type of wp_newsletter_sent.open from tinyint(3) unsigned to tinyint(1) unsigned
+)
+
+11-03-2025 10:42:51 - INFO  - 8.7.3 - 171,3 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+)
+
+11-03-2025 10:42:51 - INFO  - 8.7.3 - 171,3 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+11-03-2025 10:42:51 - INFO  - 8.7.3 - 171,3 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+11-03-2025 10:42:51 - INFO  - 8.7.3 - 171,3 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+11-03-2025 10:42:51 - INFO  - 8.7.3 - 171,3 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+    [wp_newsletter_logs.status] => Changed type of wp_newsletter_logs.status from int(11) to int
+)
+
+11-03-2025 10:42:51 - INFO  - 8.7.3 - 171,3 Mo/512 Mo - romweb-byrom > Backing up options of 8.7.1
+11-03-2025 10:42:51 - INFO  - 8.7.3 - 171,5 Mo/512 Mo - romweb-byrom > End
+11-03-2025 10:42:54 - INFO  - 8.7.3 - 40,8 Mo/512 Mo - romweb-byrom > Start upgrade from 8.7.1
+11-03-2025 10:42:54 - INFO  - 8.7.3 - 40,4 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+11-03-2025 10:42:54 - INFO  - 8.7.3 - 40,4 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+)
+
+11-03-2025 10:42:54 - INFO  - 8.7.3 - 40,4 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+)
+
+11-03-2025 10:42:54 - INFO  - 8.7.3 - 40,4 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+11-03-2025 10:42:54 - INFO  - 8.7.3 - 40,4 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+11-03-2025 10:42:54 - INFO  - 8.7.3 - 40,4 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+11-03-2025 10:42:54 - INFO  - 8.7.3 - 40,4 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+    [wp_newsletter_logs.status] => Changed type of wp_newsletter_logs.status from int(11) to int
+)
+
+11-03-2025 10:42:54 - INFO  - 8.7.3 - 40,4 Mo/512 Mo - romweb-byrom > Deleting settings backup newsletter_backup_8.3.6
+11-03-2025 10:42:54 - INFO  - 8.7.3 - 40,4 Mo/512 Mo - romweb-byrom > End
+12-03-2025 11:34:05 - INFO  - 8.7.4 - 36,3 Mo/512 Mo - romweb-byrom > Start upgrade from 8.7.3
+12-03-2025 11:34:05 - INFO  - 8.7.4 - 35,8 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+12-03-2025 11:34:05 - INFO  - 8.7.4 - 35,8 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+)
+
+12-03-2025 11:34:05 - INFO  - 8.7.4 - 35,8 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+)
+
+12-03-2025 11:34:05 - INFO  - 8.7.4 - 35,8 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+12-03-2025 11:34:05 - INFO  - 8.7.4 - 35,8 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+12-03-2025 11:34:05 - INFO  - 8.7.4 - 35,8 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+12-03-2025 11:34:05 - INFO  - 8.7.4 - 35,8 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+    [wp_newsletter_logs.status] => Changed type of wp_newsletter_logs.status from int(11) to int
+)
+
+12-03-2025 11:34:06 - INFO  - 8.7.4 - 35,8 Mo/512 Mo - romweb-byrom > Backing up options of 8.7.3
+12-03-2025 11:34:06 - INFO  - 8.7.4 - 35,9 Mo/512 Mo - romweb-byrom > End

@@ -1,0 +1,4 @@
+03-12-2023 21:30:53 - ERROR - 8.0.4 - 37,5 Mo/512 Mo - [cron] > Blocked by transient newsletter_main_engine set 0 seconds ago by /home/ajdnccx/www/;webd260.cluster030.gra.hosting.ovh.net
+12-12-2023 14:09:28 - ERROR - 8.0.4 - 37,5 Mo/512 Mo - [cron] > Blocked by transient newsletter_main_engine set 0 seconds ago by /home/ajdnccx/www/;webd260.cluster030.gra.hosting.ovh.net
+17-12-2023 16:06:00 - ERROR - 8.0.4 - 37,5 Mo/512 Mo - [cron] > Blocked by transient newsletter_main_engine set 0 seconds ago by /home/ajdnccx/www/;webd260.cluster030.gra.hosting.ovh.net
+29-12-2023 06:38:09 - ERROR - 8.0.4 - 38,1 Mo/512 Mo - [cron] > Blocked by transient newsletter_main_engine set 0 seconds ago by /home/ajdnccx/www/;webd260.cluster030.gra.hosting.ovh.net

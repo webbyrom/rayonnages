@@ -1,0 +1,39 @@
+18-04-2024 14:47:22 - INFO  - 8.3.0 - 50,6 Mo/512 Mo - romweb-byrom > Start upgrade from 8.0.4
+18-04-2024 14:47:22 - INFO  - 8.3.0 - 50,8 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+18-04-2024 14:47:22 - INFO  - 8.3.0 - 50,8 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+)
+
+18-04-2024 14:47:22 - INFO  - 8.3.0 - 50,8 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+)
+
+18-04-2024 14:47:22 - INFO  - 8.3.0 - 50,8 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+18-04-2024 14:47:22 - INFO  - 8.3.0 - 50,8 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+18-04-2024 14:47:22 - INFO  - 8.3.0 - 50,9 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+18-04-2024 14:47:22 - INFO  - 8.3.0 - 50,9 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+)
+
+18-04-2024 14:47:22 - INFO  - 8.3.0 - 50,9 Mo/512 Mo - romweb-byrom > Deleting settings backup newsletter_backup_7.0.0
+18-04-2024 14:47:22 - INFO  - 8.3.0 - 51,0 Mo/512 Mo - romweb-byrom > Backing up options of 8.0.4
+18-04-2024 14:47:22 - INFO  - 8.3.0 - 51,1 Mo/512 Mo - romweb-byrom > End

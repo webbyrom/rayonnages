@@ -1,0 +1,27 @@
+#cookie-banner {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    z-index: 1000;
+}
+
+#cookie-banner a {
+    color: #f0c040;
+    text-decoration: none;
+}
+
+#cookie-banner button {
+    background: #f0c040;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+#cookie-banner button:hover {
+    background: #cd4906;
+    color: white;
+}

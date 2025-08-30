@@ -1,0 +1,78 @@
+29-07-2025 16:51:26 - INFO  - 8.9.2 - 33,1 Mo/512 Mo - [cron] > Start upgrade from 8.9.1
+29-07-2025 16:51:26 - INFO  - 8.9.2 - 32,1 Mo/512 Mo - [cron] > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+29-07-2025 16:51:26 - INFO  - 8.9.2 - 32,1 Mo/512 Mo - [cron] > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+)
+
+29-07-2025 16:51:27 - INFO  - 8.9.2 - 32,2 Mo/512 Mo - [cron] > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+)
+
+29-07-2025 16:51:27 - INFO  - 8.9.2 - 32,1 Mo/512 Mo - [cron] > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+29-07-2025 16:51:27 - INFO  - 8.9.2 - 32,1 Mo/512 Mo - [cron] > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+29-07-2025 16:51:27 - INFO  - 8.9.2 - 32,1 Mo/512 Mo - [cron] > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+29-07-2025 16:51:27 - INFO  - 8.9.2 - 32,1 Mo/512 Mo - [cron] > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+)
+
+29-07-2025 16:51:27 - INFO  - 8.9.2 - 32,1 Mo/512 Mo - [cron] > Backing up options of 8.9.1
+29-07-2025 16:51:27 - INFO  - 8.9.2 - 32,4 Mo/512 Mo - [cron] > End
+31-07-2025 16:18:45 - INFO  - 8.9.2 - 59,5 Mo/512 Mo -  > Start upgrade from 8.7.4
+31-07-2025 16:18:45 - INFO  - 8.9.2 - 59,9 Mo/512 Mo -  > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+31-07-2025 16:18:46 - INFO  - 8.9.2 - 59,9 Mo/512 Mo -  > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+)
+
+31-07-2025 16:18:46 - INFO  - 8.9.2 - 59,9 Mo/512 Mo -  > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+)
+
+31-07-2025 16:18:46 - INFO  - 8.9.2 - 59,9 Mo/512 Mo -  > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+31-07-2025 16:18:46 - INFO  - 8.9.2 - 59,9 Mo/512 Mo -  > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+31-07-2025 16:18:46 - INFO  - 8.9.2 - 59,9 Mo/512 Mo -  > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+31-07-2025 16:18:46 - INFO  - 8.9.2 - 59,9 Mo/512 Mo -  > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+    [wp_newsletter_logs.status] => Changed type of wp_newsletter_logs.status from int(11) to int
+)
+
+31-07-2025 16:18:46 - INFO  - 8.9.2 - 59,9 Mo/512 Mo -  > Deleting settings backup newsletter_backup_8.4.2
+31-07-2025 16:18:46 - INFO  - 8.9.2 - 59,9 Mo/512 Mo -  > Backing up options of 8.7.4
+31-07-2025 16:18:46 - INFO  - 8.9.2 - 60,0 Mo/512 Mo -  > End

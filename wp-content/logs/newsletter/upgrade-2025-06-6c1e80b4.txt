@@ -1,0 +1,228 @@
+05-06-2025 13:44:02 - INFO  - 8.7.4 - 64,1 Mo/512 Mo -  > Start upgrade from 8.7.1
+05-06-2025 13:44:02 - INFO  - 8.7.4 - 64,6 Mo/512 Mo -  > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+05-06-2025 13:44:02 - INFO  - 8.7.4 - 64,6 Mo/512 Mo -  > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+)
+
+05-06-2025 13:44:02 - INFO  - 8.7.4 - 64,6 Mo/512 Mo -  > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+)
+
+05-06-2025 13:44:02 - INFO  - 8.7.4 - 64,6 Mo/512 Mo -  > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+05-06-2025 13:44:02 - INFO  - 8.7.4 - 64,6 Mo/512 Mo -  > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+05-06-2025 13:44:02 - INFO  - 8.7.4 - 64,6 Mo/512 Mo -  > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+05-06-2025 13:44:02 - INFO  - 8.7.4 - 64,6 Mo/512 Mo -  > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+)
+
+05-06-2025 13:44:02 - INFO  - 8.7.4 - 64,7 Mo/512 Mo -  > Backing up options of 8.7.1
+05-06-2025 13:44:02 - INFO  - 8.7.4 - 64,8 Mo/512 Mo -  > End
+05-06-2025 16:09:15 - INFO  - 8.8.7 - 157,1 Mo/512 Mo - [cron] > Start upgrade from 8.7.4
+05-06-2025 16:09:15 - INFO  - 8.8.7 - 161,2 Mo/512 Mo - [cron] > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+05-06-2025 16:09:15 - INFO  - 8.8.7 - 161,2 Mo/512 Mo - [cron] > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+)
+
+05-06-2025 16:09:15 - INFO  - 8.8.7 - 161,2 Mo/512 Mo - [cron] > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+)
+
+05-06-2025 16:09:15 - INFO  - 8.8.7 - 161,2 Mo/512 Mo - [cron] > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+05-06-2025 16:09:15 - INFO  - 8.8.7 - 161,2 Mo/512 Mo - [cron] > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+05-06-2025 16:09:15 - INFO  - 8.8.7 - 161,2 Mo/512 Mo - [cron] > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+05-06-2025 16:09:15 - INFO  - 8.8.7 - 161,2 Mo/512 Mo - [cron] > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+)
+
+05-06-2025 16:09:15 - INFO  - 8.8.7 - 161,2 Mo/512 Mo - [cron] > Deleting settings backup newsletter_backup_8.4.2
+05-06-2025 16:09:15 - INFO  - 8.8.7 - 161,2 Mo/512 Mo - [cron] > Backing up options of 8.7.4
+05-06-2025 16:09:16 - INFO  - 8.8.7 - 161,3 Mo/512 Mo - [cron] > End
+05-06-2025 16:09:23 - INFO  - 8.8.7 - 135,1 Mo/512 Mo - romweb-byrom > Start upgrade from 8.7.4
+05-06-2025 16:09:23 - INFO  - 8.8.7 - 134,3 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+05-06-2025 16:09:23 - INFO  - 8.8.7 - 134,3 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+)
+
+05-06-2025 16:09:24 - INFO  - 8.8.7 - 134,3 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+)
+
+05-06-2025 16:09:24 - INFO  - 8.8.7 - 134,3 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+05-06-2025 16:09:24 - INFO  - 8.8.7 - 134,3 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+05-06-2025 16:09:24 - INFO  - 8.8.7 - 134,3 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+05-06-2025 16:09:24 - INFO  - 8.8.7 - 134,3 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+)
+
+05-06-2025 16:09:24 - INFO  - 8.8.7 - 134,3 Mo/512 Mo - romweb-byrom > Deleting settings backup newsletter_backup_8.5.5
+05-06-2025 16:09:24 - INFO  - 8.8.7 - 134,4 Mo/512 Mo - romweb-byrom > End
+05-06-2025 16:10:54 - INFO  - 8.8.7 - 174,8 Mo/512 Mo - romweb-byrom > Start upgrade from 8.7.4
+05-06-2025 16:10:54 - INFO  - 8.8.7 - 173,9 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+05-06-2025 16:10:54 - INFO  - 8.8.7 - 173,9 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+)
+
+05-06-2025 16:10:54 - INFO  - 8.8.7 - 173,9 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+)
+
+05-06-2025 16:10:54 - INFO  - 8.8.7 - 173,9 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+05-06-2025 16:10:55 - INFO  - 8.8.7 - 173,9 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+05-06-2025 16:10:55 - INFO  - 8.8.7 - 173,9 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+05-06-2025 16:10:55 - INFO  - 8.8.7 - 173,9 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+)
+
+05-06-2025 16:10:55 - INFO  - 8.8.7 - 174,0 Mo/512 Mo - romweb-byrom > End
+24-06-2025 15:54:39 - INFO  - 8.9.1 - 31,9 Mo/512 Mo - [cron] > Start upgrade from 8.8.7
+24-06-2025 15:54:39 - INFO  - 8.9.1 - 31,5 Mo/512 Mo - [cron] > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+24-06-2025 15:54:39 - INFO  - 8.9.1 - 31,5 Mo/512 Mo - [cron] > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+)
+
+24-06-2025 15:54:39 - INFO  - 8.9.1 - 31,5 Mo/512 Mo - [cron] > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+)
+
+24-06-2025 15:54:39 - INFO  - 8.9.1 - 31,5 Mo/512 Mo - [cron] > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+24-06-2025 15:54:39 - INFO  - 8.9.1 - 31,5 Mo/512 Mo - [cron] > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+24-06-2025 15:54:39 - INFO  - 8.9.1 - 31,5 Mo/512 Mo - [cron] > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+24-06-2025 15:54:39 - INFO  - 8.9.1 - 31,5 Mo/512 Mo - [cron] > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+)
+
+24-06-2025 15:54:39 - INFO  - 8.9.1 - 31,5 Mo/512 Mo - [cron] > Backing up options of 8.8.7
+24-06-2025 15:54:39 - INFO  - 8.9.1 - 31,8 Mo/512 Mo - [cron] > End
+24-06-2025 15:54:52 - INFO  - 8.9.1 - 21,3 Mo/512 Mo - romweb-byrom > Start upgrade from 8.8.7
+24-06-2025 15:54:52 - INFO  - 8.9.1 - 20,6 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_emails`] => Created table `wp_newsletter_emails`
+)
+
+24-06-2025 15:54:52 - INFO  - 8.9.1 - 20,6 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_sent`] => Created table `wp_newsletter_sent`
+)
+
+24-06-2025 15:54:52 - INFO  - 8.9.1 - 20,6 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter`] => Created table `wp_newsletter`
+)
+
+24-06-2025 15:54:52 - INFO  - 8.9.1 - 20,6 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_user_logs`] => Created table `wp_newsletter_user_logs`
+)
+
+24-06-2025 15:54:52 - INFO  - 8.9.1 - 20,6 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_user_meta`] => Created table `wp_newsletter_user_meta`
+)
+
+24-06-2025 15:54:52 - INFO  - 8.9.1 - 20,6 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_stats`] => Created table `wp_newsletter_stats`
+)
+
+24-06-2025 15:54:52 - INFO  - 8.9.1 - 20,6 Mo/512 Mo - romweb-byrom > Array
+(
+    [`wp_newsletter_logs`] => Created table `wp_newsletter_logs`
+)
+
+24-06-2025 15:54:52 - INFO  - 8.9.1 - 20,6 Mo/512 Mo - romweb-byrom > Deleting settings backup newsletter_backup_8.6.4
+24-06-2025 15:54:52 - INFO  - 8.9.1 - 20,7 Mo/512 Mo - romweb-byrom > End

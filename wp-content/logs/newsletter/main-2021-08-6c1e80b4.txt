@@ -1,0 +1,2 @@
+04-08-2021 02:41:58 - ERROR - v: 7.2.0 - m: 73,1 Mo, u: 0 - Blocked by transient newsletter_main_engine set 0 seconds ago by /home/drcreatigd/Prod/;webm211.cluster026.gra.hosting.ovh.net
+26-08-2021 03:13:04 - ERROR - v: 7.2.0 - m: 73,1 Mo, u: 0 - Blocked by transient newsletter_main_engine set 0 seconds ago by /home/drcreatigd/Prod/;webm280.cluster026.gra.hosting.ovh.net

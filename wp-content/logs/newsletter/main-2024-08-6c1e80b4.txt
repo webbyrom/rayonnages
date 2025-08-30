@@ -1,0 +1,1 @@
+24-08-2024 01:44:30 - FATAL - 8.4.2 - 26,3 Mo/512 Mo - [cron] > Delivery engine lock already set: can be due to concurrente executions or fatal error during delivery

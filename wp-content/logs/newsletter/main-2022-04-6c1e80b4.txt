@@ -1,0 +1,1 @@
+25-04-2022 19:46:23 - ERROR - 7.4.2 - 28,9 Mo/512 Mo - [cron] > Blocked by transient newsletter_main_engine set 0 seconds ago by /home/ajdnccx/www/;webd260.cluster030.gra.hosting.ovh.net
